@@ -38,8 +38,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "dbf2f18c-103d-4adc-998e-c0a2fc107910",
             "zIndex": -1,
+            "id": "dbf2f18c-103d-4adc-998e-c0a2fc107910",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Physical Device Zone",
@@ -71,8 +71,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "efd81223-71c8-49c8-880a-8659d35a65d8",
             "zIndex": -1,
+            "id": "efd81223-71c8-49c8-880a-8659d35a65d8",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "\n",
@@ -106,8 +106,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "a013d88a-4e72-409d-9320-59d5479b85dd",
             "zIndex": -1,
+            "id": "a013d88a-4e72-409d-9320-59d5479b85dd",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Server Zone",
@@ -144,8 +144,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "651e7440-de32-4031-9ade-d2b4f1c43a95",
             "zIndex": -1,
+            "id": "651e7440-de32-4031-9ade-d2b4f1c43a95",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "User/External Network Zone",
@@ -174,13 +174,6 @@
                 "bc8b9657-acb0-4524-a4dd-7fd3c6515087",
                 "b6b3c252-6bd3-4e8a-bb0d-84f2b421a7a5"
               ]
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -204,6 +197,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -287,7 +281,6 @@
               ]
             },
             "id": "fdc31c4c-a50b-458c-863e-72b1c9ddab9c",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "Operator",
@@ -321,6 +314,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -404,7 +398,6 @@
               ]
             },
             "id": "3b2fdac3-76f9-4366-be6e-98b4438ccbe4",
-            "zIndex": 2,
             "data": {
               "type": "tm.Actor",
               "name": "Administrator",
@@ -438,6 +431,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -521,7 +515,6 @@
               ]
             },
             "id": "6d4fdffa-4f95-4abe-a26a-2dd86319258d",
-            "zIndex": 3,
             "data": {
               "type": "tm.Process",
               "name": "Sensor\n Firmware\n (ESP32)",
@@ -593,6 +586,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 5,
             "ports": {
               "groups": {
                 "top": {
@@ -750,8 +744,7 @@
                 "denialOfService": 2,
                 "elevationOfPrivilege": 0
               }
-            },
-            "zIndex": 5
+            }
           },
           {
             "position": {
@@ -774,6 +767,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 6,
             "ports": {
               "groups": {
                 "top": {
@@ -892,8 +886,7 @@
                 "denialOfService": 0,
                 "elevationOfPrivilege": 1
               }
-            },
-            "zIndex": 6
+            }
           },
           {
             "position": {
@@ -916,6 +909,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 7,
             "ports": {
               "groups": {
                 "top": {
@@ -1012,8 +1006,7 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
-            },
-            "zIndex": 7
+            }
           },
           {
             "position": {
@@ -1036,6 +1029,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 8,
             "ports": {
               "groups": {
                 "top": {
@@ -1132,8 +1126,7 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
-            },
-            "zIndex": 8
+            }
           },
           {
             "position": {
@@ -1156,6 +1149,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 9,
             "ports": {
               "groups": {
                 "top": {
@@ -1274,8 +1268,7 @@
                 "denialOfService": 0,
                 "elevationOfPrivilege": 0
               }
-            },
-            "zIndex": 9
+            }
           },
           {
             "position": {
@@ -1301,6 +1294,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 10,
             "ports": {
               "groups": {
                 "top": {
@@ -1384,7 +1378,6 @@
               ]
             },
             "id": "6d317276-f655-4a24-84f6-764ad0ad9f95",
-            "zIndex": 10,
             "data": {
               "type": "tm.Store",
               "name": "D1-Device Flash",
@@ -1936,6 +1929,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 12,
             "ports": {
               "groups": {
                 "top": {
@@ -2019,7 +2013,6 @@
               ]
             },
             "id": "93449b22-9221-42d1-9b73-63256ec6769f",
-            "zIndex": 12,
             "data": {
               "type": "tm.Store",
               "name": "D3-System Logs",
@@ -2135,8 +2128,8 @@
             },
             "visible": true,
             "shape": "td-text-block",
-            "id": "bc8b9657-acb0-4524-a4dd-7fd3c6515087",
             "zIndex": 14,
+            "id": "bc8b9657-acb0-4524-a4dd-7fd3c6515087",
             "data": {
               "type": "tm.Text",
               "name": "IoT Network Zone",
@@ -2169,6 +2162,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 15,
             "ports": {
               "groups": {
                 "top": {
@@ -2252,7 +2246,6 @@
               ]
             },
             "id": "b6b3c252-6bd3-4e8a-bb0d-84f2b421a7a5",
-            "zIndex": 15,
             "data": {
               "type": "tm.Store",
               "name": "D2-Mobius Database",
